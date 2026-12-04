@@ -26,7 +26,7 @@ Antes analista de sistemas, ahora desarrollador backend en NextCore Consulting. 
 ## Actividad en GitHub
 
 <details>
-<summary>Estadísticas de repositorios y lenguajes</summary>
+<summary><kbd>&nbsp;<br>&nbsp;&nbsp;📊 <b>Ver estadísticas de repositorios y lenguajes</b>&nbsp;&nbsp;<br>&nbsp;</kbd></summary>
 <br>
 <img src="metrics.svg" alt="Estadísticas de repositorios y lenguajes" width="480">
 </details>

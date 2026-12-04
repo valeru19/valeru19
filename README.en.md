@@ -26,7 +26,7 @@ Former systems analyst, now a backend developer at NextCore Consulting. I turn v
 ## GitHub activity
 
 <details>
-<summary>Repository and language statistics</summary>
+<summary><kbd>&nbsp;<br>&nbsp;&nbsp;📊 <b>Show repository and language statistics</b>&nbsp;&nbsp;<br>&nbsp;</kbd></summary>
 <br>
 <img src="metrics.svg" alt="Repository and language statistics" width="480">
 </details>

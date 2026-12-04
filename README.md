@@ -26,7 +26,7 @@
 ## Активность на GitHub
 
 <details>
-<summary>Статистика репозиториев и языков</summary>
+<summary><kbd>&nbsp;<br>&nbsp;&nbsp;📊 <b>Показать статистику репозиториев и языков</b>&nbsp;&nbsp;<br>&nbsp;</kbd></summary>
 <br>
 <img src="metrics.svg" alt="Статистика репозиториев и языков" width="480">
 </details>
