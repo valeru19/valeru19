@@ -1,10 +1,8 @@
 name: Update profile metrics
 
 on:
-  # Обновление раз в сутки
   schedule:
     - cron: "17 2 * * *"
-  # Обновление после изменений профиля
   push:
     branches:
       - main
@@ -26,15 +24,21 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: valeru19
           template: classic
-          base: header, activity, community, repositories
+          base: header, community, repositories
           config_timezone: Europe/Warsaw
+
+          # Анализ языков по коммитам автора, а не только по push events
+          commits_authoring: Валерий Кожин, valeru19, 135430416+valeru19@users.noreply.github.com, lilkogin01@gmail.com
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
           plugin_languages_details: percentage, bytes-size
           plugin_languages_indepth: yes
-          plugin_languages_analysis_timeout: 15
-          plugin_languages_analysis_timeout_repositories: 10
+          plugin_languages_indepth_custom: valeru19/XML-Parser, valeru19/Movie-tracker, valeru19/car-ads-service, valeru19/bradobrei_party, valeru19/GitActionsPython, valeru19/Hydroponic_expert_system, valeru19/Decision_support_systems, valeru19/StatisticLabs, valeru19/Student-s_portfolio, valeru19/Portfolio_front
+          plugin_languages_categories: data, markup, programming
+          plugin_languages_analysis_timeout: 30
+          plugin_languages_analysis_timeout_repositories: 15
+
           output_action: commit
           committer_branch: main
           committer_message: "chore: update GitHub profile metrics"
