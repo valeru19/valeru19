@@ -1,99 +1,36 @@
-<div align="center">
+<p align="right"><a href="README.md">Русский</a> · <a href="README.en.md">English</a> · <b>Español</b></p>
 
-# Valery Kozhin
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-es-dark-mobile.svg"><source media="(max-width: 600px)" srcset="assets/hero-es-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-es-dark.svg"><img src="assets/hero-es-light.svg" alt="Valery Kozhin — Desarrollador backend · web · datos" width="100%"></picture>
 
-### Desarrollador Web · Aplicaciones Web · Análisis de Datos
+Antes analista de sistemas, ahora desarrollador backend en NextCore Consulting. Convierto una idea difusa en requisitos, diagramas y criterios de aceptación, y después en código que funciona.
 
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-555555?style=for-the-badge)](README.md)
-[![English](https://img.shields.io/badge/🇬🇧_English-555555?style=for-the-badge)](README.en.md)
-[![Español](https://img.shields.io/badge/🇪🇸_Español-2F80ED?style=for-the-badge)](README.es.md)
+**Ahora:** backend de productos comerciales y de la plataforma AI-Analyze · máster en la PNRPU · AutoSpread
 
-Desarrollo aplicaciones web para distintas necesidades: diseño interfaces y lógica del servidor, trabajo con bases de datos, integraciones y análisis de datos.
+**[Portafolio](https://valeru19.github.io/Portfolio/)** · **[Telegram](https://t.me/Desert_Lis)** · **[Currículum en hh.ru](https://spb.hh.ru/resume/ee683c75ff10f7d8690039ed1f4b5679303742)**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://valeru19.github.io/Portfolio/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Desert_Lis)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/valeru19)
+## Proyectos
 
-</div>
+<p align="center">
+<a href="https://github.com/valeru19/Diploma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/max-es-dark.svg"><img src="assets/max-es-light.svg" alt="MAX Broadcast Bot: Envíos del decanato en MAX: al instante o programados, con control de entrega" width="410"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/autospread-es-dark.svg"><img src="assets/autospread-es-light.svg" alt="AutoSpread: Arbitraje P2P en una Mini App de Telegram. Un operador confirma las operaciones de dinero" width="410"></picture>
+<a href="https://github.com/valeru19/Warehouse_system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/xenia-es-dark.svg"><img src="assets/xenia-es-light.svg" alt="Xenia WMS: Sistema de gestión de almacén: backend asíncrono, migraciones e interfaz web" width="410"></picture></a>
+<a href="https://github.com/valeru19/ASCI_Clinic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/clinic-es-dark.svg"><img src="assets/clinic-es-light.svg" alt="AIS Clinic: Sistema de información clínica: SPA, API REST, esquema de BD y diagramas UML/C4" width="410"></picture></a>
+<a href="https://github.com/valeru19/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-es-dark.svg"><img src="assets/portfolio-es-light.svg" alt="Portfolio: Web de currículum: RU/EN, temas, formularios de contacto y reseñas" width="410"></picture></a>
+<a href="https://github.com/valeru19/Hydroponic_expert_system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hydro-es-dark.svg"><img src="assets/hydro-es-light.svg" alt="Hydroponic Expert: Sistema experto que evalúa las condiciones de cultivo y da recomendaciones" width="410"></picture></a>
+</p>
 
----
+## Tecnologías
 
-## Sobre mí
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-mobile.svg"><source media="(max-width: 600px)" srcset="assets/stack-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Backend: Python, FastAPI, SQLAlchemy, Celery, Go, Gin, Java; Frontend: TypeScript, JavaScript, React, Next.js, HTML, CSS; Data: PostgreSQL, MySQL, MongoDB, Redis; Infra: Docker, Nginx, GitHub Actions, Linux" width="100%"></picture>
 
-Desarrollo aplicaciones web para resolver necesidades prácticas y empresariales. Trabajo tanto en frontend como en backend, diseño API REST y estructuras de bases de datos. También me dedico al análisis y procesamiento de datos y a la automatización de procesos.
+## Actividad en GitHub
 
-- Desarrollo frontend y backend de aplicaciones web.
-- Diseño de API REST, bases de datos e integraciones.
-- Procesamiento, análisis y visualización de datos.
-- Automatización de tareas y procesos en segundo plano.
-- Contenedores, Git y CI/CD.
-
-## Lenguajes y tecnologías
-
-Las tecnologías siguientes aparecen en mis repositorios de GitHub. Las estadísticas de lenguajes se generan automáticamente a partir del código de los repositorios.
-
-<div align="center">
-
-**Lenguajes de programación y marcado**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Web y Backend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-**Bases de datos e infraestructura**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-</div>
-
-## Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías principales |
-|:--|:--|:--|
-| [AutoSpread](https://github.com/valeru19/AutoSpread) | Automatización del trading P2P con integración de API de exchanges e interfaz de Telegram. | Python, SQLAlchemy, PostgreSQL, Redis |
-| [MAX Broadcast Bot](https://github.com/valeru19/Diploma) | Plataforma de gestión de envíos con interfaz web, API y cola de tareas en segundo plano. | FastAPI, React, TypeScript, PostgreSQL, Redis, Celery |
-| [AIS Clinic](https://github.com/valeru19/ASCI_Clinic) | Sistema de información clínica con interfaz web, API y base de datos. | React, FastAPI, PostgreSQL |
-| [Portfolio](https://github.com/valeru19/Portfolio) | Sitio personal con soporte RU/EN, temas y formularios de contacto. | React, TypeScript, FastAPI, SQLite |
-| [Warehouse System](https://github.com/valeru19/Warehouse_system) | Backend de gestión de almacén con operaciones asíncronas y migraciones de base de datos. | FastAPI, SQLAlchemy, PostgreSQL, Redis |
-| [Hydroponic Expert System](https://github.com/valeru19/Hydroponic_expert_system) | Sistema experto que evalúa las condiciones de cultivo y genera recomendaciones. | React, TypeScript |
-
-## Estadísticas de GitHub
-
-<div align="center">
-
-<img src="./metrics.svg" alt="Estadísticas de GitHub y lenguajes más utilizados" width="100%" />
-
-</div>
-
-> Las estadísticas se generan automáticamente mediante GitHub Actions.
+<details>
+<summary>Estadísticas de repositorios y lenguajes</summary>
+<br>
+<img src="metrics.svg" alt="Estadísticas de repositorios y lenguajes" width="480">
+</details>
 
 ---
 
-<div align="center">
-
-**Abierto a proyectos interesantes y colaboraciones.**
-
-[Telegram](https://t.me/Desert_Lis) · [Portfolio](https://valeru19.github.io/Portfolio/)
-
-<sub>Gracias por visitar mi perfil ✨</sub>
-
-</div>
+¿Tienes un proyecto o una vacante? [Escríbeme por Telegram](https://t.me/Desert_Lis).
