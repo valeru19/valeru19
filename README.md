@@ -4,6 +4,10 @@
 
 ### Web Developer · Web Applications · Data Analytics
 
+[![Русский](https://img.shields.io/badge/🇷🇺_Русский-2F80ED?style=for-the-badge)](README.md)
+[![English](https://img.shields.io/badge/🇬🇧_English-555555?style=for-the-badge)](README.en.md)
+[![Español](https://img.shields.io/badge/🇪🇸_Español-555555?style=for-the-badge)](README.es.md)
+
 Разрабатываю веб-приложения под разные задачи: проектирую интерфейсы и серверную логику, работаю с базами данных, интеграциями и анализом данных.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://valeru19.github.io/Portfolio/)
@@ -26,7 +30,7 @@
 
 ## Языки и технологии
 
-Ниже — технологии, которые встречаются в моих репозиториях. Языковые карточки статистики формируются автоматически по коду GitHub-репозиториев.
+Ниже — технологии, которые встречаются в моих репозиториях. Языковая статистика формируется автоматически по коду GitHub-репозиториев.
 
 <div align="center">
 
@@ -80,7 +84,7 @@
 
 </div>
 
-> Карточка статистики генерируется GitHub Actions автоматически. Первый запуск можно выполнить вручную во вкладке **Actions → Update profile metrics → Run workflow**.
+> Карточка статистики генерируется GitHub Actions автоматически.
 
 ---
 
