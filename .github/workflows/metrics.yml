@@ -31,8 +31,6 @@ jobs:
           commits_authoring: Валерий Кожин, valeru19, 135430416+valeru19@users.noreply.github.com, lilkogin01@gmail.com
           plugin_languages: yes
           plugin_languages_limit: 8
-          # Контрастные цвета: в режиме indepth часть языков иначе остаётся белой
-          plugin_languages_colors: "python:#3b82f6, cython:#f97316, c:#22c55e, go:#06b6d4, javascript:#facc15, html:#ef4444, svg:#ec4899, css:#a855f7, typescript:#14b8a6, java:#a16207"
           plugin_languages_sections: most-used
           plugin_languages_details: percentage, bytes-size
           plugin_languages_indepth: yes
@@ -44,4 +42,19 @@ jobs:
           output_action: commit
           committer_branch: main
           committer_message: "chore: update GitHub profile metrics"
-          filename: metrics.svg
+          filename: metrics.raw.svg
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Recolor languages
+        run: |
+          python3 .github/scripts/recolor_metrics.py metrics.raw.svg metrics.svg
+          git add metrics.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: recolor profile metrics"
+          git push
