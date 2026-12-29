@@ -1,4 +1,4 @@
-<p align="right"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a></p>
+<p align="right"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a></p> 
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-ru-dark-mobile.svg"><source media="(max-width: 600px)" srcset="assets/hero-ru-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg"><img src="assets/hero-ru-light.svg" alt="Валерий Кожин — Backend-разработчик · веб-приложения · данные" width="100%"></picture>
 
